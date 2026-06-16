@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="Titulo"><img src="imagen/Logo 2.png" alt=""></div>  
+  <div class="Eslogan">Equilibrando la química paso a paso</div>  
+    <div class="caja2-container"> 
+    <div class="caja2-track" id="caja2Track"> 
+      <div class="caja2-slide" style="background-image: url('imagen/imagen\ 1.jpeg');"></div> 
+      
+      <div class="caja2-slide" style="background-image: url('imagen/img4.png');"></div> 
+      <div class="caja2-slide" style="background-image: url('imagen/img5.png');"></div> 
+      <div class="caja2-slide" style="background-image: url('imagen/img6.png');"></div> 
+      <div class="caja2-slide" style="background-image: url('imagen/img7.png');"></div> 
+      <div class="caja2-slide" style="background-image: url('imagen/img8.png');"></div> 
+      <div class="caja2-slide" style="background-image: url('imagen/img22.png');"></div> 
+    </div> 
+    <button class="caja2-button prev" onclick="moveCaja2(-1)">❮</button> 
+    <button class="caja2-button next" onclick="moveCaja2(1)">❯</button> 
+  </div> 
+ 
+  <script> 
+    let currentCaja2 = 0; 
+    const caja2Track = document.getElementById('caja2Track'); 
+    const caja2Slides = document.querySelectorAll('.caja2-slide'); 
+ 
+    function moveCaja2(direction) { 
+      currentCaja2 += direction; 
+      if (currentCaja2 < 0) currentCaja2 = caja2Slides.length - 1; 
+      if (currentCaja2 >= caja2Slides.length) currentCaja2 = 0; 
+      caja2Track.style.transform = `translateX(-${currentCaja2 * 100}%)`; 
+    } 
+  </script> 
+ 
+ 
+
+   <div class="producto"> 
+        <a href="#"></a> 
+        <figure> 
+            <img src="imagen/Logo 2.png" alt=""> 
+            <div class="Vision"> 
+                <a href="pagina2.html"><h3>Síntesis
+                </h3></a> 
+            </div> 
+        </figure> 
+    </div> 
+<div class="producto"> 
+        <a href="#"></a> 
+        <figure> 
+            <img src="imagen/Logo 2.png" alt=""> 
+            <div class="Contenido"> 
+                <a href="pagina3.html"><h3>Doble sustitución</h3></a> 
+            </div> 
+        </figure> 
+    </div>
+
+  
+<div class="producto"> 
+        <a href="#"></a> 
+        <figure> 
+            <img src="imagen/Logo 2.png" alt=""> 
+            <div class="Logo"> 
+                <a href="pagina4.html"><h3>Sustitución 
+                </h3></a> 
+            </div> 
+        </figure> 
+    </div>
+<div class="producto"> 
+        <a href="#"></a> 
+        <figure> 
+            <img src="imagen/Logo 2.png" alt=""> 
+            <div class="Contenido"> 
+                <a href="pagina5.html"><h3>Descomposición
+                </h3></a> 
+            </div> 
+        </figure> 
+    </div>
+
+</body>
+</html>
