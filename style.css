@@ -1,365 +1,231 @@
-.Titulo{
-    width: 100%;
-    height: 900px;
-    background-color: rgb(255, 255, 255);
-        margin-bottom: 20px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-        font-size: 40px;
-        text-align: center;
-        color: black;
-}
-
 body{
-    background-color: rgb(201, 236, 233);
-}
-.Eslogan{
-   width: 100%;
-    height: 40px;
-        margin-bottom: 20px;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-        font-size: 40px;
-        text-align: center;
-        color: black;
-        text-align: center;
+    background-color: rgb(201, 236, 233); /*color del body(fondo)*/
+    font-family: "Slabo 27px", serif; /*tipo de letra*/
 }
 
-.producto{ 
-  height: 300px; 
-    width: 300px; 
-    justify-content: center; 
-    align-items: center; 
-    
-    float: left; 
-    margin-left: 1%; 
-    margin-bottom: 25px; 
-    border-radius: 15px; 
-} 
-.producto figure{ 
-    position: relative; 
-    height: 300px; 
-    width: 300px; 
-    cursor: pointer; 
-    overflow: hidden; 
-    border-radius: 6px; 
-    box-shadow: 0px 15px 25px rgba(0,0,0,0.50); 
-    float: left; 
-    margin-left: 1%; 
-    margin-bottom: 25px; 
-    border-radius: 15px; 
-} 
-.producto figure img{ 
-    width: 100%; 
-    height: 100%; 
-    transition: all 400ms ease-out; 
-    will-change: transform; 
-} 
-.producto figure .Vision{ 
-    position: absolute; 
-    top: 0; 
-    width: 100%; 
-    height: 100%; 
-  
-    transition: all 400ms ease-out; 
-    opacity: 0; 
-    visibility: hidden; 
-   text-align: center; 
-} 
-.producto figure:hover > .Vision { 
-    opacity: 1; 
-    visibility: visible; 
-} 
-.producto figure:hover > .Vision h3{ 
-    margin-top: 70px; 
-    margin-bottom: 15px; 
-} 
-.producto figure:hover > img{ 
-    transform: scale(1.3); 
-} 
-.producto figure .Vision h3{ 
-    color: rgba(105, 117, 119, 0.7); 
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    font-size: 80px;
-    font-weight: 400; 
-    margin-bottom: 120px; 
-transition: all 400ms ease-out; 
-margin-top: 30px; 
-} 
-.producto figure img{ 
-width: 100%; 
-height: 100%; 
-transition: all 400ms ease-out; 
-will-change: transform; 
+/* tamaño del header */
+.bg-header{
+    margin: 50px; /*margen del header*/
+    height: 300px; /*alto del header*/
+    width: auto; /*el ancho se calcula automaticamente con el alto*/
 }
 
-.Vision{
-    width: 31%;
-    height: 400px;
-    float: left;
-    margin-left: 2%;
-    margin-bottom: 30px;
-    background: rgba(105, 117, 119, 0.7); 
-    text-align: center;
-
+/* tamaño del contenedor del logo */
+.container{
+    width: 317px;/*ancho del contenedor del logo*/
+    height: auto;/* La altura se ajusta proporcionalmente */
+    margin-right: auto;/* Las margenes se ajustan proporcionalmente */
+    margin-left: auto;
 }
 
-.producto figure img{ 
-    width: 100%; 
-    height: 100%; 
-    transition: all 400ms ease-out; 
-    will-change: transform; 
-} 
-.producto figure .Mision{ 
-    position: absolute; 
-    top: 0; 
-    width: 100%; 
-    height: 100%; 
-  
-    transition: all 400ms ease-out; 
-    opacity: 0; 
-    visibility: hidden; 
-   text-align: center; 
-} 
-.producto figure:hover > .Mision { 
-    opacity: 1; 
-    visibility: visible; 
-} 
-.producto figure:hover > .Mision h3{ 
-    margin-top: 70px; 
-    margin-bottom: 15px; 
-} 
-.producto figure:hover > img{ 
-    transform: scale(1.3); 
-} 
-.producto figure .Vision h3{ 
-    color: black; 
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 40px;
-    font-weight: 400; 
-    margin-bottom: 120px; 
-transition: all 400ms ease-out; 
-margin-top: 30px; 
-} 
-.producto figure img{ 
-width: 100%; 
-height: 100%; 
-transition: all 2000ms ease-out; 
-will-change: transform; 
+/* tamaño del logo */
+.logo-principal{
+    width: 317px; /* Ancho fijo del logo */
+    height: auto; /* La altura se ajusta proporcionalmente */
+    align-content: center;/* alinea el logo en el centro */
+    border-radius: 50%; /* redondea el logo */
 }
 
-.Mision{
-    width: 31%;
-    height: 400px;
-    float: left;
-    margin-left: 2%;
-    margin-bottom: 30px;
-    background-color: blanchedalmond;
-    text-align: center;
+/* ESLOGAN dentro de <main> */
+.eslogan{
+    text-align: center; /* alineacion del texto */
+    font-size: 1.8em; /* tamaño de la letra */
+    color: rgb(0, 100, 90);/* color de la letra */
+    font-family: "Slabo 27px", serif; /*tipo de letra*/
+    margin: 30px auto; /*margen del eslogan*/
+}
 
+/* Contenedor que centra las 4 tarjetas de forma simétrica */
+.productos-grid{
+    display: flex; /*tipo de los contenedores*/
+    flex-wrap: wrap; /* si los contenedores no caben en una fila, bajan a la siguiente */
+    justify-content: center; /* centra todas los contenedores horizontalmente */
+    gap: 25px; /* espacio uniforme entre tarjetas */
+    margin-bottom: 30px; /* margen que hay debajo de los contenedores */
 }
-.producto{ 
-  height: 300px; 
-    width: 300px; 
-    justify-content: center; 
-    align-items: center; 
-    
-    float: left; 
-    margin-left: 5%; 
-    margin-bottom: 25px; 
-    border-radius: 15px; 
-} 
-.producto figure{ 
-    position: relative; 
-    height: 300px; 
-    width: 300px; 
-    cursor: pointer; 
-    overflow: hidden; 
-    border-radius: 6px; 
-    box-shadow: 0px 15px 25px rgba(0,0,0,0.50); 
-    float: left; 
-    margin-left: 5%; 
-    margin-bottom: 25px; 
-    border-radius: 15px; 
-} 
-.producto figure img{ 
-    width: 100%; 
-    height: 100%; 
-    transition: all 400ms ease-out; 
-    will-change: transform; 
-} 
-.producto figure .Logo{ 
-    position: absolute; 
-    top: 0; 
-    width: 100%; 
-    height: 100%; 
-    background: rgba(105, 117, 119, 0.7); 
-    transition: all 400ms ease-out; 
-    opacity: 0; 
-    visibility: hidden; 
-   text-align: center; 
-} 
-.producto figure:hover > .Logo { 
-    opacity: 1; 
-    visibility: visible; 
-} 
-.producto figure:hover > .Logo h3{ 
-    margin-top: 70px; 
-    margin-bottom: 15px; 
-} 
-.producto figure:hover > img{ 
-    transform: scale(1.3); 
-} 
-.producto figure .Logo h3{ 
-    color: black; 
-    font-size: 40px;
-    font-weight: 400; 
-    margin-bottom: 120px; 
-transition: all 400ms ease-out; 
-margin-top: 30px; 
-} 
-.producto figure img{ 
-width: 100%; 
-height: 100%; 
-transition: all 400ms ease-out; 
-will-change: transform; 
-} 
-.Logo{
-    width: 31%;
-    height: 400px;
-    float: left;
-    margin-left: 2%;
-    margin-bottom: 30px;
-    background-color: blanchedalmond;
-    text-align: center;
 
+/* Tarjeta individual */
+.producto{
+    height: 300px; /*tam alto*/
+    width: 300px;/*tam ancho*/
+    border-radius: 15px; /*tam del borde redondo*/
 }
-.producto{ 
-  height: 300px; 
-    width: 300px; 
-    justify-content: center; 
-    align-items: center; 
-    
-    float: left; 
-    margin-left: 5%; 
-    margin-bottom: 25px; 
-    border-radius: 15px; 
-} 
-.producto figure{ 
-    position: relative; 
-    height: 300px; 
-    width: 300px; 
-    cursor: pointer; 
-    overflow: hidden; 
-    border-radius: 6px; 
-    box-shadow: 0px 15px 25px rgba(0,0,0,0.50); 
-    float: left; 
-    margin-left: 5%; 
-    margin-bottom: 25px; 
-    border-radius: 15px; 
-} 
-.producto figure img{ 
-    width: 100%; 
-    height: 100%; 
-    transition: all 400ms ease-out; 
-    will-change: transform; 
-} 
-.producto figure .Contenido{ 
-    position: absolute; 
-    top: 0; 
-    width: 100%; 
-    height: 100%; 
-    background: rgba(105, 117, 119, 0.7); 
-    transition: all 400ms ease-out; 
-    opacity: 0; 
-    visibility: hidden; 
-   text-align: center; 
-} 
-.producto figure:hover > .Contenido { 
-    opacity: 1; 
-    visibility: visible; 
-} 
-.producto figure:hover > .Contenido h3{ 
-    margin-top: 70px; 
-    margin-bottom: 15px; 
-} 
-.producto figure:hover > img{ 
-    transform: scale(1.3); 
-} 
-.producto figure .Contenido h3{ 
-    color: black; 
-    font-weight: 400; 
-    margin-bottom: 120px; 
-transition: all 400ms ease-out; 
-margin-top: 30px; 
-font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-font-size: 30PX;
-} 
-.producto figure img{ 
-width: 100%; 
-height: 100%; 
-transition: all 400ms ease-out; 
-will-change: transform; 
-} 
-        
-.Contenido{
-    width: 31%;
-    height: 400px;
-    float: left;
-    margin-left: 2%;
-    margin-bottom: 30px;
-    background-color: blanchedalmond;
-    text-align: center;
+
+/* La figura es el marco que recorta la imagen y sirve de referencia
+   para posicionar el overlay (position: relative + position: absolute) */
+.producto figure{
+    position: relative;
+    height: 300px;
+    width: 300px;
+    cursor: pointer; /*etiqueta para cambiar de forma al mouse cuando se pasa por el contenedor*/
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.50); /*color de la sombra que hay debajo*/
 }
-img{
-    width: 100%;
+
+.producto figure img{
+    width: 100%; /*ajuste de las imagenes sobre el contenedor*/
     height: 100%;
-
-
+    transition: all 400ms ease-out; /* transición suave al hacer zoom */
+    will-change: transform; /* le avisa al navegador que este elemento va a animarse (mejor rendimiento) */
 }
 
-.caja2-container { 
-  position: relative; 
-  width: 100%; 
-  height: 670px; 
-  overflow: hidden; 
-  margin-bottom: 25px; 
-} 
- 
-.caja2-track { 
-  display: flex; 
-  transition: transform 0.5s ease; 
-  height: 100%; 
-} 
- 
-.caja2-slide { 
-  min-width: 100%; 
-  height: 100%; 
-  background-size: cover; 
-  background-position: center; 
-} 
- 
-/* Botones */ 
-.caja2-button { 
-  position: absolute; 
-  top: 50%; 
-  transform: translateY(-50%); 
-background-color: rgba(0, 0, 0, 0.5); 
-color: white; 
-border: none; 
-padding: 10px 15px; 
-cursor: pointer; 
-z-index: 10; 
-font-size: 18px; 
-border-radius: 50%; 
-} 
-.caja2-button:hover { 
-background-color: rgba(0, 0, 0, 0.8); 
-} 
-.prev { 
-left: 20px; 
-} 
-.next { 
-right: 20px; 
+/* Efecto de zoom en la imagen al pasar el mouse sobre la figura */
+.producto figure:hover > img{
+    transform: scale(1.0);
 }
+
+
+/* --- Overlay único para las 4 tarjetas
+(antes existían 4 clases distintas: .Vision, .Mision,
+   .Logo, .Contenido, con estilos casi idénticos y algunas inconsistencias.
+   Se unificaron en una sola clase .overlay con estilo consistente, porque su 
+   profesor es un pte. --- */
+.producto figure .overlay{
+    position: absolute;
+    top: 0;
+    width: 100%;/*ajuste del tamaño del overlay*/
+    height: 100%;/*ajuste del tamaño del overlay*/
+    background-color: rgb(105, 117, 119); /* color del overlay */
+    transition: all 400ms ease-out; /*tiempo de la transicion*/
+    opacity: 0;/* transparencia de overlay (0 = transparente, 1 = opaco)*/
+    visibility: hidden;
+    text-align: center; /* alineacion del texto*/
+}
+
+/*animacion del mouse sobre el contenedor*/
+.producto figure:hover > .overlay{
+    opacity: 0.9; /* transparencia de overlay (0 = transparente, 1 = opaco)*/
+    visibility: visible;
+}
+
+/*margen del texto entre el contenedor*/
+.producto figure:hover > .overlay h3{
+    margin-top: 70px;
+    margin-bottom: 15px;
+}
+
+/* Estilo del texto dentro del overlay */
+.producto figure .overlay h3{
+    color: black;
+    font-family: "Slabo 27px", serif; /*tipo de letra*/
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 30px;
+    margin-bottom: 120px;
+    transition: all 400ms ease-out;
+}
+
+/* Tamaño base del overlay (se usa cuando no está dentro de .producto figure,
+   por si se reutiliza en otro contexto) */
+.overlay{
+    width: 31%;
+    height: 400px;
+    background-color: rgb(105, 117, 119);
+    text-align: center;
+}
+
+
+/* --- Carrusel de imagenes--- */
+.caja2-container{
+    position: relative;
+    width: 100%;
+    max-width: 2000px; /* evita que el carrusel se vea gigante en pantallas grandes */
+    margin-left: auto;/* centra el carrusel horizontalmente */
+    margin-right: auto;
+    aspect-ratio: 16 / 9; /* mantiene siempre la proporción real de las imágenes (1920x1080),
+                              evitando que se vean cortadas al maximizar/minimizar la ventana */
+    overflow: hidden;
+    margin-bottom: 25px;
+    margin-top: 60px;
+    border-radius: 1em;
+}
+
+/* Contenedor interno que se desplaza (translateX) para pasar de una imagen a otra */
+.caja2-track{
+    display: flex;
+    transition: transform 0.5s ease;
+    height: 100%;
+}
+
+/* Cada slide individual del carrusel */
+.caja2-slide{
+    min-width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+/* Botones de navegación (flechas) del carrusel */
+.caja2-button{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);  /* centra verticalmente el botón respecto al carrusel */
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10; /* asegura que el botón quede por encima de las imágenes */
+    font-size: 18px;
+    border-radius: 50%;
+}
+.caja2-button:hover{
+    background-color: rgba(0, 0, 0, 0.8);
+}
+.prev{
+    left: 20px;
+}
+.next{
+    right: 20px;
+}
+
+/* --- Footer --- */
+.site-footer{
+    background-color: rgb(0, 60, 55);
+    color: white;
+    padding: 40px 20px 20px;
+    margin-top: 40px;
+}
+
+/* Contenedor flex que organiza las columnas del footer (institución, redes) */
+.footer-container{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-col h4{
+    margin-bottom: 12px;
+    color: rgb(201, 236, 233);
+}
+
+.footer-col a{
+    display: block;
+    color: white;
+    margin-bottom: 8px;
+    opacity: 0.85;
+    transition: opacity 200ms;
+}
+.footer-col a:hover{
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* Los links de redes sociales se apilan verticalmente */
+.footer-redes{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-copy{
+    text-align: center;
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
 a{
-    text-decoration: none;
+    text-decoration: none; /* quita el subrayado por defecto de todos los enlaces */
 }
